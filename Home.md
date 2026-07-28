@@ -1,5 +1,4 @@
-==============================
-FILE: Home.md
+
 ==============================
 
 <p align="center">
@@ -275,8 +274,7 @@ FILE: _Sidebar.md
 ![Risk](https://img.shields.io/badge/Risk-Critical-D64545)
 
 
-==============================
-FILE: _Footer.md
+
 ==============================
 
 ---
