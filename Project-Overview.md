@@ -2,187 +2,79 @@
   <img
     src="https://github.com/user-attachments/assets/d5450acd-afb7-4e09-837b-60e7b4e616b9"
     alt="Hossain Group HR Turnover Analytics Dashboard"
-    width="78%">
+    width="75%">
 </p>
 
 <h1 align="center">✨ Project Overview</h1>
 
 <p align="center">
-  <strong>Bangladesh-focused synthetic HR turnover analytics for workforce reporting, retention planning and portfolio development.</strong>
+  <strong>Bangladesh-focused synthetic HR turnover analytics for learning, reporting and portfolio development.</strong>
 </p>
 
 <p align="center">
   <img alt="Status" src="https://img.shields.io/badge/Status-Portfolio%20Ready-2EA44F">
   <img alt="Release" src="https://img.shields.io/badge/Release-v1.2.0-7B61FF">
+  <img alt="Context" src="https://img.shields.io/badge/Context-Bangladesh-1E8E5A">
   <img alt="Records" src="https://img.shields.io/badge/Records-762-0A66C2">
-  <img alt="Risk" src="https://img.shields.io/badge/Risk-Critical-D64545">
 </p>
 
 ---
 
-## 📌 About the Project
+## About the Project
 
-**Hossain Group HR Turnover Analytics BD** is an end-to-end HR analytics portfolio project built around a fictional Bangladesh-based organisation.
+**Hossain Group HR Turnover Analytics BD** is an end-to-end HR analytics portfolio project developed around a fictional Bangladesh-based organisation.
 
-The project converts synthetic employee joining, headcount and separation records into management-ready insights using:
+The project converts synthetic employee joining, headcount and separation records into management-ready HR insights.
 
-- Microsoft Excel
-- Power BI
-- Python and pandas
-- Kaggle notebooks
-- Looker Studio
-- GitHub documentation and automation
+### Included Platforms
 
-> **Core workflow:** employee records → validation → turnover calculation → risk classification → dashboard reporting → HR action
-
----
-
-## 🎯 Project Objectives
-
-The project is designed to help users:
-
-1. Calculate employee turnover accurately.
-2. Monitor opening, closing and average headcount.
-3. Compare turnover across departments.
-4. Analyse employee exit reasons.
-5. Identify high-risk workforce segments.
-6. Create management-ready HR dashboards.
-7. Practise responsible synthetic-data analytics.
-8. Build a professional HR analytics portfolio.
-
----
-
-## 📊 Project Snapshot
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="25%" align="center">
-      <strong>762</strong><br>
-      Employee records
-    </td>
-    <td width="25%" align="center">
-      <strong>242</strong><br>
-      Hires
-    </td>
-    <td width="25%" align="center">
-      <strong>170</strong><br>
-      Exits
-    </td>
-    <td width="25%" align="center">
-      <strong>20.74%</strong><br>
-      Annualized turnover
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<table>
-  <thead>
-    <tr>
-      <th align="center">Metric</th>
-      <th align="center">Result</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">Analysis period</td>
-      <td align="center"><strong>01 Jan 2025 – 30 Jun 2026</strong></td>
-    </tr>
-    <tr>
-      <td align="center">Opening headcount</td>
-      <td align="center"><strong>520</strong></td>
-    </tr>
-    <tr>
-      <td align="center">Closing headcount</td>
-      <td align="center"><strong>592</strong></td>
-    </tr>
-    <tr>
-      <td align="center">Average headcount</td>
-      <td align="center"><strong>546.44</strong></td>
-    </tr>
-    <tr>
-      <td align="center">Period turnover</td>
-      <td align="center"><strong>31.11%</strong></td>
-    </tr>
-    <tr>
-      <td align="center">Annualized turnover</td>
-      <td align="center"><strong>20.74%</strong></td>
-    </tr>
-    <tr>
-      <td align="center">Current risk level</td>
-      <td align="center"><strong>Critical</strong></td>
-    </tr>
-  </tbody>
-</table>
-
-</div>
-
----
-
-## 🧰 Technology Stack
-
-| Platform | Project use |
+| Platform | Primary use |
 |---|---|
-| **Excel** | Turnover calculator, formulas, filters and dashboard |
-| **Power BI** | Semantic model, DAX measures and management reporting |
-| **Python** | Data generation, validation, transformation and automation |
-| **Kaggle** | Reproducible notebook analysis and portfolio publishing |
-| **Looker Studio** | Browser-based reporting and presentation |
-| **GitHub** | Version control, documentation, security and collaboration |
+| **Excel** | Formula-driven calculations, filters and dashboard reporting |
+| **Power BI** | Interactive reporting, semantic modelling and executive insights |
+| **Python** | Data validation, transformation and reproducible analysis |
+| **Kaggle** | Notebook publication and portfolio demonstration |
+| **Looker Studio** | Browser-based dashboard development |
 
 ---
 
-## 🧩 Main Project Components
+## Core Workflow
 
-| Component | Purpose |
-|---|---|
-| Raw employee dataset | Employee-level joining and exit records |
-| Processed analytics tables | Headcount, hires, exits and turnover summaries |
-| Excel calculator | Formula-driven HR analysis |
-| Power BI Project | Interactive management dashboard |
-| Python scripts | Validation and project automation |
-| Kaggle notebook | Reproducible analysis workflow |
-| Looker Studio file | Browser-based dashboard-ready data |
-| Documentation | Usage, provenance, security and citation guidance |
+> Employee records → data validation → turnover calculation → risk classification → dashboard reporting → HR action
 
----
+```mermaid
+flowchart LR
+    A[Employee Records] --> B[Data Validation]
+    B --> C[Turnover Calculation]
+    C --> D[Risk Classification]
+    D --> E[Dashboard Reporting]
+    E --> F[HR Decision Support]
+Project Objectives
+Calculate employee turnover accurately
+Compare department-level turnover exposure
+Analyse exit reasons and workforce movement
+Identify high-risk workforce areas
+Support retention planning
+Demonstrate practical HR analytics capability
+Provide reusable synthetic data for learning
+Project Scope
 
-## 🛡️ Data Ethics
+This project includes:
 
-**Hossain Group is a fictional project company.**
+762 synthetic employee records
+Opening and closing headcount analysis
+Hire and exit calculations
+Period and annualized turnover
+Department-level comparison
+Turnover risk classification
+Excel, Power BI, Python and Looker Studio outputs
+Kaggle-ready notebook and metadata
+Data Ethics
 
-All employee records, names, departments, locations and workforce metrics are synthetic.
+Hossain Group is used only as a fictional project organisation.
 
-The project contains:
-
-- no real employee data;
-- no confidential organisational data;
-- no personally identifiable information;
-- no production HRIS information.
+No real employee, confidential company or personally identifiable information is included.
 
 The dataset must not be represented as authentic organisational HR data.
 
----
-
-## 👤 Author
-
-<p align="center">
-  <strong>Musa</strong><br>
-  Human Resources Professional and HR Analytics Practitioner from Bangladesh
-</p>
-
----
-
-<p align="center">
-  <a href="Home">Home</a> ·
-  <a href="Dataset-Usage-Guide">Dataset Usage Guide</a> ·
-  <a href="Analytics-Workflow">Analytics Workflow</a> ·
-  <a href="Project-Resources">Project Resources</a>
-</p>
+<p align="center"> <a href="Home">Home</a> · <a href="Dataset-Usage-Guide">Dataset Usage Guide</a> · <a href="Analytics-Workflow">Analytics Workflow</a> · <a href="Project-Resources">Project Resources</a> </p> ```
