@@ -1,4 +1,5 @@
-
+==============================
+FILE: Home.md
 ==============================
 
 <p align="center">
@@ -44,6 +45,7 @@
   <a href="#-project-snapshot">Snapshot</a> ·
   <a href="#-what-you-can-do">Use Cases</a> ·
   <a href="#-analytics-workflow">Workflow</a> ·
+  <a href="#-metric-definitions">Metrics</a> ·
   <a href="#-quick-start">Quick Start</a> ·
   <a href="#-project-resources">Resources</a>
 </p>
@@ -68,34 +70,81 @@ The project converts synthetic employee joining, headcount and separation record
 
 ## 📊 Project Snapshot
 
+<div align="center">
+
 <table>
-<tr>
-<td width="25%" align="center"><strong>762</strong><br>Employee records</td>
-<td width="25%" align="center"><strong>242</strong><br>Hires</td>
-<td width="25%" align="center"><strong>170</strong><br>Exits</td>
-<td width="25%" align="center"><strong>20.74%</strong><br>Annualized turnover</td>
-</tr>
+  <tr>
+    <td width="25%" align="center">
+      <strong>762</strong><br>
+      Employee records
+    </td>
+    <td width="25%" align="center">
+      <strong>242</strong><br>
+      Hires
+    </td>
+    <td width="25%" align="center">
+      <strong>170</strong><br>
+      Exits
+    </td>
+    <td width="25%" align="center">
+      <strong>20.74%</strong><br>
+      Annualized turnover
+    </td>
+  </tr>
 </table>
 
-| Metric | Result |
-|---|---:|
-| Analysis period | **01 Jan 2025 – 30 Jun 2026** |
-| Opening headcount | **520** |
-| Closing headcount | **592** |
-| Average headcount | **546.44** |
-| Period turnover | **31.11%** |
-| Annualized turnover | **20.74%** |
-| Current risk level | **Critical** |
+<br>
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Metric</th>
+      <th align="center">Result</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Analysis period</td>
+      <td align="center"><strong>01 Jan 2025 – 30 Jun 2026</strong></td>
+    </tr>
+    <tr>
+      <td align="center">Opening headcount</td>
+      <td align="center"><strong>520</strong></td>
+    </tr>
+    <tr>
+      <td align="center">Closing headcount</td>
+      <td align="center"><strong>592</strong></td>
+    </tr>
+    <tr>
+      <td align="center">Average headcount</td>
+      <td align="center"><strong>546.44</strong></td>
+    </tr>
+    <tr>
+      <td align="center">Period turnover</td>
+      <td align="center"><strong>31.11%</strong></td>
+    </tr>
+    <tr>
+      <td align="center">Annualized turnover</td>
+      <td align="center"><strong>20.74%</strong></td>
+    </tr>
+    <tr>
+      <td align="center">Current risk level</td>
+      <td align="center"><strong>Critical</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 ---
 
 ## 🎯 What You Can Do
 
 <table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
-### HR Analytics
+### 👥 HR Analytics
 
 - Calculate opening, closing and average headcount
 - Measure monthly and annualized turnover
@@ -103,10 +152,10 @@ The project converts synthetic employee joining, headcount and separation record
 - Analyse exit reasons and workforce movement
 - Support retention planning and management reporting
 
-</td>
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
-### Portfolio Practice
+### 💼 Portfolio Practice
 
 - Build Excel dashboards
 - Develop Power BI reports
@@ -115,8 +164,8 @@ The project converts synthetic employee joining, headcount and separation record
 - Prepare Looker Studio visuals
 - Learn responsible synthetic HR data use
 
-</td>
-</tr>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -153,13 +202,46 @@ Annualized Turnover Rate =
 Period Turnover Rate × 12 / Number of Months
 ```
 
-| Annualized turnover | Risk level | Suggested response |
-|---:|---|---|
-| Below 5% | Low | Maintain current practices |
-| 5% to below 10% | Moderate | Monitor trends and conduct stay interviews |
-| 10% to below 15% | High | Investigate manager, pay and career factors |
-| 15% to below 20% | Very High | Begin a focused retention plan |
-| 20% or above | Critical | Escalate for executive review |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Annualized turnover</th>
+      <th align="center">Risk level</th>
+      <th align="center">Suggested response</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Below 5%</td>
+      <td align="center">Low</td>
+      <td align="center">Maintain current practices</td>
+    </tr>
+    <tr>
+      <td align="center">5% to below 10%</td>
+      <td align="center">Moderate</td>
+      <td align="center">Monitor trends and conduct stay interviews</td>
+    </tr>
+    <tr>
+      <td align="center">10% to below 15%</td>
+      <td align="center">High</td>
+      <td align="center">Investigate manager, pay and career factors</td>
+    </tr>
+    <tr>
+      <td align="center">15% to below 20%</td>
+      <td align="center">Very High</td>
+      <td align="center">Begin a focused retention plan</td>
+    </tr>
+    <tr>
+      <td align="center">20% or above</td>
+      <td align="center">Critical</td>
+      <td align="center">Escalate for executive review</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 ---
 
@@ -179,27 +261,115 @@ python scripts/generate_powerbi_project.py
 
 ### Start with the Right File
 
-| Goal | Recommended file |
-|---|---|
-| Employee-level calculations | `data/raw/employee_master.csv` |
-| Excel analysis | `excel/Hossain_Group_Employee_Turnover_Calculator.xlsx` |
-| Power BI reporting | `powerbi/Hossain_Group_Turnover.pbip` |
-| Python and Kaggle | `notebooks/Hossain_Group_Turnover_Analysis.ipynb` |
-| Looker Studio | `looker_studio/hossain_group_looker_studio.csv` |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Goal</th>
+      <th align="center">Recommended file</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Employee-level calculations</td>
+      <td align="center"><code>data/raw/employee_master.csv</code></td>
+    </tr>
+    <tr>
+      <td align="center">Excel analysis</td>
+      <td align="center"><code>excel/Hossain_Group_Employee_Turnover_Calculator.xlsx</code></td>
+    </tr>
+    <tr>
+      <td align="center">Power BI reporting</td>
+      <td align="center"><code>powerbi/Hossain_Group_Turnover.pbip</code></td>
+    </tr>
+    <tr>
+      <td align="center">Python and Kaggle</td>
+      <td align="center"><code>notebooks/Hossain_Group_Turnover_Analysis.ipynb</code></td>
+    </tr>
+    <tr>
+      <td align="center">Looker Studio</td>
+      <td align="center"><code>looker_studio/hossain_group_looker_studio.csv</code></td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 ---
 
 ## 🔗 Project Resources
 
-| Resource | Purpose |
-|---|---|
-| [Main Repository](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd) | Source code and project files |
-| [README](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd#readme) | Full project overview |
-| [Dataset Usage Guide](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/DATASET_USAGE_GUIDE.md) | Detailed usage, formulas and workflows |
-| [Data Provenance](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/DATA_PROVENANCE.md) | Sources, methodology and citation |
-| [Code of Conduct](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/CODE_OF_CONDUCT.md) | Community participation standards |
-| [Security Policy](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/SECURITY.md) | Vulnerability and HR-data guidance |
-| [Release Notes v1.2.0](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/releases/tag/RELEASE_NOTES_v1.2.0) | Security and Power BI release details |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Resource</th>
+      <th align="center">Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd">
+          Main Repository
+        </a>
+      </td>
+      <td align="center">Source code and project files</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd#readme">
+          README
+        </a>
+      </td>
+      <td align="center">Full project overview</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/DATASET_USAGE_GUIDE.md">
+          Dataset Usage Guide
+        </a>
+      </td>
+      <td align="center">Detailed usage, formulas and workflows</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/DATA_PROVENANCE.md">
+          Data Provenance
+        </a>
+      </td>
+      <td align="center">Sources, methodology and citation</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/CODE_OF_CONDUCT.md">
+          Code of Conduct
+        </a>
+      </td>
+      <td align="center">Community participation standards</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/SECURITY.md">
+          Security Policy
+        </a>
+      </td>
+      <td align="center">Vulnerability and HR-data guidance</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/releases/tag/RELEASE_NOTES_v1.2.0">
+          Release Notes v1.2.0
+        </a>
+      </td>
+      <td align="center">Security and Power BI release details</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 ---
 
@@ -223,8 +393,10 @@ For machine-readable citation metadata, see [`CITATION.cff`](https://github.com/
 
 ## 👤 Author
 
-**Musa**  
-Human Resources Professional and HR Analytics Practitioner from Bangladesh
+<p align="center">
+  <strong>Musa</strong><br>
+  Human Resources Professional and HR Analytics Practitioner from Bangladesh
+</p>
 
 ---
 
@@ -239,42 +411,76 @@ Human Resources Professional and HR Analytics Practitioner from Bangladesh
 FILE: _Sidebar.md
 ==============================
 
-## 🧭 Wiki Navigation
+<h2 align="center">🧭 Wiki Navigation</h2>
 
-- [[Home]]
-- [[Project Overview]]
-- [[Dataset Usage Guide]]
-- [[Data Provenance]]
-- [[Analytics Workflow]]
-- [[Metric Definitions]]
-- [[Quick Start]]
-- [[Project Resources]]
-
----
-
-## 🔗 Repository Resources
-
-- [Main Repository](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd)
-- [README](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd#readme)
-- [Dataset Usage Guide](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/DATASET_USAGE_GUIDE.md)
-- [Data Provenance](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/DATA_PROVENANCE.md)
-- [Code of Conduct](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/CODE_OF_CONDUCT.md)
-- [Security Policy](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/SECURITY.md)
-- [License](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/LICENSE)
-- [Release Notes v1.2.0](https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/releases/tag/RELEASE_NOTES_v1.2.0)
+<p align="center">
+  <a href="Home">Home</a><br>
+  <a href="Project-Overview">Project Overview</a><br>
+  <a href="Dataset-Usage-Guide">Dataset Usage Guide</a><br>
+  <a href="Data-Provenance">Data Provenance</a><br>
+  <a href="Analytics-Workflow">Analytics Workflow</a><br>
+  <a href="Metric-Definitions">Metric Definitions</a><br>
+  <a href="Quick-Start">Quick Start</a><br>
+  <a href="Project-Resources">Project Resources</a>
+</p>
 
 ---
 
-## 📌 Project Status
+<h2 align="center">🔗 Repository Resources</h2>
 
-![Release](https://img.shields.io/badge/Release-v1.2.0-7B61FF)
+<p align="center">
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd">
+    Main Repository
+  </a>
+  <br>
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd#readme">
+    README
+  </a>
+  <br>
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/DATASET_USAGE_GUIDE.md">
+    Dataset Usage Guide
+  </a>
+  <br>
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/DATA_PROVENANCE.md">
+    Data Provenance
+  </a>
+  <br>
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/CODE_OF_CONDUCT.md">
+    Code of Conduct
+  </a>
+  <br>
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/SECURITY.md">
+    Security Policy
+  </a>
+  <br>
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/LICENSE">
+    License
+  </a>
+  <br>
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/releases/tag/RELEASE_NOTES_v1.2.0">
+    Release Notes v1.2.0
+  </a>
+</p>
 
-![Records](https://img.shields.io/badge/Records-762-0A66C2)
+---
 
-![Risk](https://img.shields.io/badge/Risk-Critical-D64545)
+<h2 align="center">📌 Project Status</h2>
+
+<p align="center">
+  <img alt="Release" src="https://img.shields.io/badge/Release-v1.2.0-7B61FF">
+</p>
+
+<p align="center">
+  <img alt="Records" src="https://img.shields.io/badge/Records-762-0A66C2">
+</p>
+
+<p align="center">
+  <img alt="Risk" src="https://img.shields.io/badge/Risk-Critical-D64545">
+</p>
 
 
-
+==============================
+FILE: _Footer.md
 ==============================
 
 ---
@@ -285,7 +491,15 @@ FILE: _Sidebar.md
 </p>
 
 <p align="center">
-  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd">Repository</a> ·
-  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/SECURITY.md">Security</a> ·
-  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/LICENSE">License</a>
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd">
+    Repository
+  </a>
+  ·
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/SECURITY.md">
+    Security
+  </a>
+  ·
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/LICENSE">
+    License
+  </a>
 </p>
