@@ -405,9 +405,7 @@ For machine-readable citation metadata, see [`CITATION.cff`](https://github.com/
 </p>
 
 
-==============================
-FILE: _Sidebar.md
-==============================
+
 
 <h2 align="center">🧭 Wiki Navigation</h2>
 
