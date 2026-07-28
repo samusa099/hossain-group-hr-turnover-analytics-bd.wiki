@@ -1,38 +1,38 @@
-<h1 align="center">📘 Dataset Usage Guide</h1>
+<h1 align="center">🧭 Dataset Usage Guide</h1>
 
 <p align="center">
   <strong>How, why and where to use the Hossain Group synthetic HR turnover dataset.</strong>
 </p>
 
 <p align="center">
-  <img alt="Dataset" src="https://img.shields.io/badge/Dataset-Synthetic%20HR-625BEB">
+  <img alt="Data Type" src="https://img.shields.io/badge/Data-Synthetic%20HR-625BEB">
   <img alt="Records" src="https://img.shields.io/badge/Records-762-0A66C2">
-  <img alt="Country" src="https://img.shields.io/badge/Context-Bangladesh-1E8E5A">
-  <img alt="License" src="https://img.shields.io/badge/License-CC0--1.0-5C6BC0">
+  <img alt="Context" src="https://img.shields.io/badge/Context-Bangladesh-1E8E5A">
+  <img alt="License" src="https://img.shields.io/badge/Dataset-CC0--1.0-5C6BC0">
 </p>
 
 ---
 
-## 🎯 Why Use This Dataset?
+## Why Use This Dataset?
 
-The dataset is designed for:
+This dataset can be used to practise HR analytics without exposing real employee information.
 
-- HR analytics practice
-- employee turnover calculation
-- workforce reporting
-- dashboard development
-- Excel and Power BI practice
-- Python and pandas analysis
-- SQL learning
-- Kaggle portfolio development
-- Looker Studio reporting
-- HR management case studies
+It is suitable for:
 
-It provides a realistic Bangladesh-focused HR context without exposing real employee or company data.
+- HR turnover calculations
+- Workforce reporting
+- Department comparison
+- Exit-reason analysis
+- Retention planning
+- Dashboard development
+- Python and SQL practice
+- Kaggle portfolio projects
+- Power BI case studies
+- Looker Studio visualisation
 
 ---
 
-## 🗂️ Start with the Right File
+## Start with the Right File
 
 <div align="center">
 
@@ -64,10 +64,6 @@ It provides a realistic Bangladesh-focused HR context without exposing real empl
       <td align="center">Looker Studio</td>
       <td align="center"><code>looker_studio/hossain_group_looker_studio.csv</code></td>
     </tr>
-    <tr>
-      <td align="center">Data definitions</td>
-      <td align="center"><code>data/metadata/data_dictionary.json</code></td>
-    </tr>
   </tbody>
 </table>
 
@@ -75,57 +71,71 @@ It provides a realistic Bangladesh-focused HR context without exposing real empl
 
 ---
 
-## 👥 HR Analytics Use Cases
+## Recommended Workflow
 
-### 1. Headcount Analysis
+```mermaid
+flowchart TD
+    A[Select Dataset File] --> B[Review Data Dictionary]
+    B --> C[Validate Dates and Employee IDs]
+    C --> D[Calculate Headcount]
+    D --> E[Calculate Hires and Exits]
+    E --> F[Calculate Turnover]
+    F --> G[Compare Departments]
+    G --> H[Build Dashboard]
+    H --> I[Prepare HR Recommendations]
+Excel Use
 
-Use the dataset to calculate:
+Use the Excel workbook for:
 
-- opening headcount;
-- closing headcount;
-- average headcount;
-- workforce growth;
-- department-wise headcount;
-- location-wise workforce distribution.
+Opening headcount
+Closing headcount
+Average headcount
+Total hires
+Total exits
+Period turnover
+Annualized turnover
+Department filters
+Location filters
+Employment-type filters
+Dashboard presentation
+Power BI Use
 
-### 2. Turnover Analysis
+Use the Power BI Project for:
 
-Measure:
+Executive KPI cards
+Monthly turnover trends
+Department comparison
+Exit-reason visuals
+Workforce movement analysis
+Risk-level reporting
+Interactive filtering
+Management presentation
+Python and Kaggle Use
 
-- period turnover;
-- annualized turnover;
-- department turnover;
-- monthly turnover trends;
-- employment-type turnover;
-- location turnover;
-- voluntary and involuntary exits.
+Use the notebook to:
 
-### 3. Exit Analysis
+Load and inspect the dataset
+Validate required columns
+Check duplicate employee IDs
+Check missing values
+Convert date columns
+Calculate turnover
+Analyse departments
+Create charts
+Publish reproducible analysis
+Looker Studio Use
 
-Analyse:
+Use the reporting CSV to:
 
-- leading exit reasons;
-- high-exit departments;
-- employee tenure before exit;
-- workforce segments requiring retention action;
-- patterns in voluntary separation.
-
-### 4. Management Reporting
-
-Prepare reports for:
-
-- HR leadership;
-- senior management;
-- departmental managers;
-- retention planning meetings;
-- monthly workforce reviews;
-- HR business-partner discussions.
-
----
-
-## 🟩 Excel Workflow
-
-1. Open:
-
-```text
-excel/Hossain_Group_Employee_Turnover_Calculator.xlsx
+Build browser-based dashboards
+Share interactive reports
+Compare departments
+Track turnover indicators
+Present HR insights without Power BI Desktop
+Responsible Use
+Use the dataset only for learning, reporting and portfolio development
+Do not present the records as real employee information
+Do not use the fictional company name to imply organisational endorsement
+Clearly state that the dataset is synthetic
+Preserve the CC0 dataset licence and project citation where appropriate
+<p align="center"> <a href="Home">Home</a> · <a href="Project-Overview">Project Overview</a> · <a href="Data-Provenance">Data Provenance</a> · <a href="Metric-Definitions">Metric Definitions</a> </p> ```
