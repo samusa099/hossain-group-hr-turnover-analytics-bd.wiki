@@ -1,1 +1,161 @@
-Welcome to the hossain-group-hr-turnover-analytics-bd wiki!
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d5450acd-afb7-4e09-837b-60e7b4e616b9"
+       alt="Hossain Group HR Turnover Analytics Dashboard"
+       width="75%">
+</p>
+<h1 align="center">Hossain Group HR Turnover Analytics BD</h1>
+<p align="center">
+  <strong>Bangladesh-focused synthetic HR turnover analytics for learning, reporting and portfolio development.</strong>
+</p>
+<p align="center">
+  <img alt="Status" src="https://img.shields.io/badge/Status-Portfolio%20Ready-2EA44F">
+  <img alt="Release" src="https://img.shields.io/badge/Release-v1.2.0-7B61FF">
+  <img alt="Context" src="https://img.shields.io/badge/Context-Bangladesh-1E8E5A">
+  <img alt="Records" src="https://img.shields.io/badge/Records-762-0A66C2">
+  <img alt="Risk" src="https://img.shields.io/badge/Risk-Critical-D64545">
+</p>
+<p align="center">
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/actions/workflows/security-and-validation.yml">
+    <img alt="Security and Project Validation" src="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/actions/workflows/security-and-validation.yml/badge.svg">
+  </a>
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/actions/workflows/codeql.yml">
+    <img alt="CodeQL" src="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/actions/workflows/codeql.yml/badge.svg">
+  </a>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.11%20%7C%203.12-3776AB?logo=python&logoColor=white">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-PBIP-F2C811?logo=powerbi&logoColor=black">
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-Ready-217346?logo=microsoft-excel&logoColor=white">
+  <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-Ready-20BEFF?logo=kaggle&logoColor=white">
+</p>
+<p align="center">
+  <a href="#-project-overview">Overview</a> ·
+  <a href="#-project-snapshot">Snapshot</a> ·
+  <a href="#-what-you-can-do">Use Cases</a> ·
+  <a href="#-analytics-workflow">Workflow</a> ·
+  <a href="#-quick-start">Quick Start</a> ·
+  <a href="#-project-resources">Resources</a>
+</p>
+---
+✨ Project Overview
+Hossain Group HR Turnover Analytics BD is an end-to-end HR analytics portfolio project built around a fictional Bangladesh-based organisation.
+The project converts synthetic employee joining, headcount and separation records into management-ready insights through:
+Excel calculations and dashboards
+Power BI Project files and semantic modelling
+Python validation and analysis
+Kaggle-ready notebook workflows
+Looker Studio-ready reporting data
+> **Core workflow:** employee records → validation → turnover calculation → risk classification → dashboard reporting → HR action
+---
+📊 Project Snapshot
+<table>
+<tr>
+<td width="25%" align="center"><strong>762</strong><br>Employee records</td>
+<td width="25%" align="center"><strong>242</strong><br>Hires</td>
+<td width="25%" align="center"><strong>170</strong><br>Exits</td>
+<td width="25%" align="center"><strong>20.74%</strong><br>Annualized turnover</td>
+</tr>
+</table>
+Metric	Result
+Analysis period	01 Jan 2025 – 30 Jun 2026
+Opening headcount	520
+Closing headcount	592
+Average headcount	546.44
+Period turnover	31.11%
+Annualized turnover	20.74%
+Current risk level	Critical
+---
+🎯 What You Can Do
+<table>
+<tr>
+<td width="50%" valign="top">
+HR Analytics
+Calculate opening, closing and average headcount
+Measure monthly and annualized turnover
+Compare departmental turnover exposure
+Analyse exit reasons and workforce movement
+Support retention planning and management reporting
+</td>
+<td width="50%" valign="top">
+Portfolio Practice
+Build Excel dashboards
+Develop Power BI reports
+Practise Python and pandas
+Publish a Kaggle notebook
+Prepare Looker Studio visuals
+Learn responsible synthetic HR data use
+</td>
+</tr>
+</table>
+---
+🧱 Analytics Workflow
+```mermaid
+flowchart LR
+    A[Employee Master Data] --> B[Python Validation]
+    B --> C[Turnover Calculation]
+    C --> D[Processed HR Metrics]
+    D --> E[Excel Dashboard]
+    D --> F[Power BI]
+    D --> G[Kaggle Notebook]
+    D --> H[Looker Studio]
+    E --> I[HR Decision Support]
+    F --> I
+    G --> I
+    H --> I
+```
+---
+🧮 Metric Definitions
+```text
+Average Headcount = (Opening Headcount + Closing Headcount) / 2
+Period Turnover Rate = Employees Exited / Average Headcount
+Annualized Turnover Rate = Period Turnover Rate × 12 / Number of Months
+```
+Annualized turnover	Risk level	Suggested response
+Below 5%	Low	Maintain current practices
+5% to below 10%	Moderate	Monitor and conduct stay interviews
+10% to below 15%	High	Investigate manager, pay and career factors
+15% to below 20%	Very High	Begin a focused retention plan
+20% or above	Critical	Escalate for executive review
+---
+🚀 Quick Start
+```bash
+git clone https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd.git
+cd hossain-group-hr-turnover-analytics-bd
+python -m pip install -r requirements.txt
+python scripts/validate_project.py
+python scripts/generate_powerbi_project.py
+```
+Start with the right file
+Goal	Recommended file
+Employee-level calculations	`data/raw/employee_master.csv`
+Excel analysis	`excel/Hossain_Group_Employee_Turnover_Calculator.xlsx`
+Power BI reporting	`powerbi/Hossain_Group_Turnover.pbip`
+Python and Kaggle	`notebooks/Hossain_Group_Turnover_Analysis.ipynb`
+Looker Studio	`looker_studio/hossain_group_looker_studio.csv`
+---
+🔗 Project Resources
+Resource	Purpose
+Main Repository	Source code and project files
+README	Full project overview
+Dataset Usage Guide	Detailed usage, formulas and workflows
+Data Provenance	Sources, methodology and citation
+Code of Conduct	Community participation standards
+Security Policy	Vulnerability and HR-data guidance
+Release Notes v1.2.0	Security and Power BI release details
+---
+🛡️ Data Ethics
+Hossain Group is used as a fictional project company.
+All employee records and workforce metrics are synthetic.
+No real employee, confidential company or personally identifiable information is included.
+The dataset must not be represented as authentic organisational HR data.
+---
+📚 Citation
+> Musa. (2026). *Hossain Group HR Turnover Analytics BD* (Version 1.2.0) [Synthetic dataset and analytics project]. GitHub.
+---
+👤 Author
+Musa  
+Human Resources Professional and HR Analytics Practitioner from Bangladesh
+---
+<p align="center">
+  <img alt="Code License" src="https://img.shields.io/badge/Code-MIT-lightgrey">
+  <img alt="Dataset License" src="https://img.shields.io/badge/Dataset-CC0--1.0-5C6BC0">
+  <img alt="Data Ethics" src="https://img.shields.io/badge/Data-Ethically%20Synthetic-625BEB">
+</p>
