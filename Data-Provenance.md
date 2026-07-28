@@ -1,4 +1,4 @@
-<h1 align="center">🧾 Data Provenance</h1>
+# 🧾 Data Provenance
 
 <p align="center">
   <strong>Source, methodology, coverage, validation and citation information.</strong>
@@ -32,7 +32,7 @@ Bangladesh-based names, locations and organisational terminology are used only t
 
 ## Collection Methodology
 
-Employee records were programmatically generated using Python for the period:
+Employee records were programmatically generated using Python for the following period:
 
 > **1 January 2025 to 30 June 2026**
 
@@ -60,50 +60,24 @@ The project checks:
 - Duplicate employee IDs
 - Missing values
 - Date consistency
-- Joining and exit-date logic
+- Joining-date and exit-date logic
 - Unsafe spreadsheet content
 - JSON validity
 - CSV structure
-- Project-file availability
+- Required project-file availability
 
 ---
 
 ## Coverage
 
-<div align="center">
-
-<table>
-  <thead>
-    <tr>
-      <th align="center">Coverage item</th>
-      <th align="center">Value</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">Start date</td>
-      <td align="center"><strong>1 January 2025</strong></td>
-    </tr>
-    <tr>
-      <td align="center">End date</td>
-      <td align="center"><strong>30 June 2026</strong></td>
-    </tr>
-    <tr>
-      <td align="center">Geographic context</td>
-      <td align="center"><strong>Bangladesh</strong></td>
-    </tr>
-    <tr>
-      <td align="center">Employee records</td>
-      <td align="center"><strong>762</strong></td>
-    </tr>
-    <tr>
-      <td align="center">Data type</td>
-      <td align="center"><strong>Synthetic HR data</strong></td>
-    </tr>
-  </tbody>
-</table>
-
-</div>
+| Coverage item | Value |
+|---|---|
+| Start date | **1 January 2025** |
+| End date | **30 June 2026** |
+| Geographic context | **Bangladesh** |
+| Employee records | **762** |
+| Data type | **Synthetic HR data** |
+| Project version | **1.2.0** |
 
 ---
 
