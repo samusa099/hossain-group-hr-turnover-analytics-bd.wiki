@@ -414,13 +414,16 @@ FILE: _Sidebar.md
 <h2 align="center">🧭 Wiki Navigation</h2>
 
 <p align="center">
-  <a href="Home">Home</a><br>
-  <a href="Project-Overview">Project Overview</a><br>
-  <a href="Dataset-Usage-Guide">Dataset Usage Guide</a><br>
-  <a href="Data-Provenance">Data Provenance</a><br>
-  <a href="Analytics-Workflow">Analytics Workflow</a><br>
-  <a href="Metric-Definitions">Metric Definitions</a><br>
-  <a href="Quick-Start">Quick Start</a><br>
+  <a href="Home">Home</a> ·
+  <a href="Project-Overview">Project Overview</a> ·
+  <a href="Dataset-Usage-Guide">Dataset Usage Guide</a> ·
+  <a href="Data-Provenance">Data Provenance</a>
+</p>
+
+<p align="center">
+  <a href="Analytics-Workflow">Analytics Workflow</a> ·
+  <a href="Metric-Definitions">Metric Definitions</a> ·
+  <a href="Quick-Start">Quick Start</a> ·
   <a href="Project-Resources">Project Resources</a>
 </p>
 
@@ -431,32 +434,31 @@ FILE: _Sidebar.md
 <p align="center">
   <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd">
     Main Repository
-  </a>
-  <br>
+  </a> ·
   <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd#readme">
     README
-  </a>
-  <br>
+  </a> ·
   <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/DATASET_USAGE_GUIDE.md">
     Dataset Usage Guide
   </a>
-  <br>
+</p>
+
+<p align="center">
   <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/DATA_PROVENANCE.md">
     Data Provenance
-  </a>
-  <br>
+  </a> ·
   <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/CODE_OF_CONDUCT.md">
     Code of Conduct
-  </a>
-  <br>
+  </a> ·
   <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/SECURITY.md">
     Security Policy
   </a>
-  <br>
+</p>
+
+<p align="center">
   <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/LICENSE">
     License
-  </a>
-  <br>
+  </a> ·
   <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/releases/tag/RELEASE_NOTES_v1.2.0">
     Release Notes v1.2.0
   </a>
@@ -468,13 +470,7 @@ FILE: _Sidebar.md
 
 <p align="center">
   <img alt="Release" src="https://img.shields.io/badge/Release-v1.2.0-7B61FF">
-</p>
-
-<p align="center">
   <img alt="Records" src="https://img.shields.io/badge/Records-762-0A66C2">
-</p>
-
-<p align="center">
   <img alt="Risk" src="https://img.shields.io/badge/Risk-Critical-D64545">
 </p>
 
@@ -493,6 +489,10 @@ FILE: _Footer.md
 <p align="center">
   <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd">
     Repository
+  </a>
+  ·
+  <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd#readme">
+    README
   </a>
   ·
   <a href="https://github.com/samusa099/hossain-group-hr-turnover-analytics-bd/blob/main/SECURITY.md">
